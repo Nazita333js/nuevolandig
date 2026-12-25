@@ -2,380 +2,425 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechMundo | El mundo de la tecnología</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECC CO | Tecnología e Innovación</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f7fc;
-            color: #222;
-            line-height: 1.6;
-        }
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080b18;
+    color: white;
+}
 
-        header {
-            background: linear-gradient(135deg, #101c50, #1769aa);
-            color: white;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #10152b;
+    border-bottom: 1px solid #282e50;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        header h1 {
-            font-size: 28px;
-        }
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-            font-weight: bold;
-        }
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
 
-        nav a:hover {
-            color: #61e5ff;
-        }
+nav a:hover {
+    color: #a78bfa;
+}
 
-        .hero {
-            min-height: 430px;
-            background: linear-gradient(120deg, #101c50dd, #1769aacc),
-            url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: white;
-            padding: 50px 20px;
-        }
+.portada {
+    padding: 110px 8%;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #080b18 20%, #080b18bb),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
 
-        .hero h2 {
-            font-size: 45px;
-            margin-bottom: 15px;
-        }
+.portada div {
+    max-width: 650px;
+}
 
-        .hero p {
-            font-size: 19px;
-            max-width: 700px;
-        }
+.etiqueta {
+    color: #a78bfa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
 
-        .btn {
-            display: inline-block;
-            background: #00c9e8;
-            color: #102044;
-            padding: 13px 25px;
-            margin-top: 25px;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: .3s;
-        }
+.portada h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 20px 0;
+    line-height: 1.1;
+}
 
-        .btn:hover {
-            background: white;
-            transform: scale(1.05);
-        }
+.portada h1 span {
+    color: #a78bfa;
+}
 
-        section {
-            padding: 65px 8%;
-        }
+.portada p {
+    color: #c1c5d8;
+    font-size: 18px;
+}
 
-        .titulo {
-            text-align: center;
-            font-size: 32px;
-            color: #14285d;
-            margin-bottom: 35px;
-        }
+.boton {
+    display: inline-block;
+    margin-top: 28px;
+    background: #8b5cf6;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
 
-        .intro {
-            text-align: center;
-            max-width: 850px;
-            margin: auto;
-            font-size: 18px;
-        }
+.boton:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
 
-        .contenedor {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 25px;
-        }
+section {
+    padding: 75px 8%;
+}
 
-        .tarjeta {
-            background: white;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 18px #00000012;
-            transition: .3s;
-        }
+.titulo {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
 
-        .tarjeta:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 10px 25px #00000020;
-        }
+.subtitulo {
+    text-align: center;
+    color: #9ca3af;
+    margin-bottom: 45px;
+}
 
-        .tarjeta img {
-            width: 100%;
-            height: 160px;
-            object-fit: cover;
-            border-radius: 10px;
-            margin-bottom: 15px;
-        }
+.informacion {
+    background: #11172d;
+    text-align: center;
+    border-radius: 18px;
+    max-width: 950px;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid #30365a;
+}
 
-        .tarjeta h3 {
-            color: #1769aa;
-            margin-bottom: 10px;
-        }
+.informacion p {
+    color: #c5c9d9;
+    font-size: 17px;
+}
 
-        .beneficios {
-            background: #e5f3ff;
-        }
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
 
-        .beneficio {
-            background: white;
-            padding: 22px;
-            border-left: 5px solid #00bcd4;
-            border-radius: 10px;
-            margin-bottom: 15px;
-        }
+.tarjeta {
+    background: #131a32;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #30365a;
+    transition: .3s;
+}
 
-        .curiosidad {
-            background: linear-gradient(135deg, #14285d, #1769aa);
-            color: white;
-            text-align: center;
-        }
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #8b5cf622;
+}
 
-        .curiosidad h2 {
-            margin-bottom: 15px;
-        }
+.icono {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
 
-        .boton-curiosidad {
-            border: none;
-            padding: 13px 25px;
-            border-radius: 25px;
-            background: #00d5ed;
-            color: #102044;
-            font-weight: bold;
-            cursor: pointer;
-            margin-top: 20px;
-        }
+.tarjeta h3 {
+    color: #b69aff;
+    margin-bottom: 12px;
+}
 
-        #dato {
-            font-size: 19px;
-            margin-top: 20px;
-        }
+.tarjeta p {
+    color: #b8bfd2;
+    line-height: 1.7;
+}
 
-        footer {
-            background: #101c50;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+.seccion-color {
+    background: #11172d;
+}
 
-        @media(max-width: 600px) {
-            header {
-                justify-content: center;
-                text-align: center;
-            }
+.lista {
+    max-width: 850px;
+    margin: auto;
+}
 
-            nav {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
+.lista div {
+    padding: 20px;
+    margin: 14px 0;
+    background: #1a2240;
+    border-radius: 10px;
+    border-left: 4px solid #8b5cf6;
+}
 
-            .hero h2 {
-                font-size: 32px;
-            }
+.lista p {
+    color: #c5c9d9;
+}
 
-            .titulo {
-                font-size: 26px;
-            }
-        }
-    </style>
+.banner {
+    text-align: center;
+    background: linear-gradient(120deg, #44218a, #1264a0);
+    padding: 65px 20px;
+}
+
+.banner h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    max-width: 700px;
+    margin: auto;
+    color: #e0e7ff;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #050711;
+    color: #999fb7;
+    border-top: 1px solid #242944;
+}
+
+footer strong {
+    color: #a78bfa;
+    font-size: 22px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .portada {
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>💻 TechMundo</h1>
+<header>
+    <div class="logo">TECC CO.</div>
 
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#que-es">¿Qué es?</a>
-            <a href="#tipos">Tipos</a>
-            <a href="#beneficios">Beneficios</a>
-            <a href="#futuro">Futuro</a>
-        </nav>
-    </header>
+    <nav>
+        <a href="#inicio">INICIO</a>
+        <a href="#nosotros">NOSOTROS</a>
+        <a href="#categorias">TECNOLOGÍAS</a>
+        <a href="#ventajas">VENTAJAS</a>
+    </nav>
+</header>
 
-    <main>
+<main>
 
-        <section class="hero" id="inicio">
-            <h2>El fascinante mundo de la tecnología</h2>
+<section class="portada" id="inicio">
+    <div>
+        <span class="etiqueta">INNOVACIÓN • CIENCIA • FUTURO</span>
 
+        <h1>Explora el futuro con <span>TECC CO</span></h1>
+
+        <p>
+            Un espacio dedicado a descubrir los avances tecnológicos,
+            aprender sobre innovación y conocer las herramientas que
+            están transformando nuestro mundo.
+        </p>
+
+        <a href="#nosotros" class="boton">CONOCER MÁS →</a>
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2 class="titulo">¿Qué es TECC CO?</h2>
+    <p class="subtitulo">Conocimiento para un mundo digital.</p>
+
+    <div class="informacion">
+        <p>
+            TECC CO es una página informativa dedicada al mundo de la
+            tecnología. Aquí encontrarás información sobre dispositivos,
+            inteligencia artificial, robótica, internet y los avances
+            científicos que ayudan a mejorar nuestra sociedad.
+        </p>
+    </div>
+</section>
+
+<section id="categorias">
+    <h2 class="titulo">Universo tecnológico</h2>
+    <p class="subtitulo">Conoce algunas de las tecnologías más importantes.</p>
+
+    <div class="tarjetas">
+
+        <article class="tarjeta">
+            <div class="icono">🤖</div>
+            <h3>Inteligencia artificial</h3>
             <p>
-                Descubre cómo la tecnología transforma nuestras vidas,
-                conecta personas y ayuda a construir el futuro.
+                Tecnología que permite a los sistemas informáticos
+                realizar tareas como analizar datos, reconocer imágenes
+                y comprender el lenguaje.
             </p>
+        </article>
 
-            <a href="#que-es" class="btn">Explorar ahora</a>
-        </section>
-
-        <section id="que-es">
-            <h2 class="titulo">¿Qué es la tecnología?</h2>
-
-            <p class="intro">
-                La tecnología es el conjunto de conocimientos, herramientas,
-                técnicas y dispositivos que utilizan las personas para
-                resolver problemas y satisfacer necesidades. Está presente
-                en nuestra vida diaria, desde los teléfonos celulares hasta
-                los grandes avances científicos.
-            </p>
-        </section>
-
-        <section id="tipos">
-            <h2 class="titulo">Tipos de tecnología</h2>
-
-            <div class="contenedor">
-
-                <article class="tarjeta">
-                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="Computadores">
-                    <h3>💻 Tecnología informática</h3>
-                    <p>
-                        Permite almacenar, procesar y compartir información
-                        mediante computadores y programas.
-                    </p>
-                </article>
-
-                <article class="tarjeta">
-                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Comunicación digital">
-                    <h3>📱 Tecnología de comunicación</h3>
-                    <p>
-                        Facilita la comunicación entre personas mediante
-                        celulares, internet y redes sociales.
-                    </p>
-                </article>
-
-                <article class="tarjeta">
-                    <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=700&q=80" alt="Robot">
-                    <h3>🤖 Inteligencia artificial</h3>
-                    <p>
-                        Permite que las máquinas realicen tareas que
-                        normalmente requieren inteligencia humana.
-                    </p>
-                </article>
-
-                <article class="tarjeta">
-                    <img src="https://images.unsplash.com/photo-1498075702571-ecb018f3752d?auto=format&fit=crop&w=700&q=80" alt="Tecnología médica">
-                    <h3>🏥 Tecnología médica</h3>
-                    <p>
-                        Ayuda a los profesionales de la salud a diagnosticar,
-                        tratar enfermedades y cuidar a las personas.
-                    </p>
-                </article>
-
-            </div>
-        </section>
-
-        <section class="beneficios" id="beneficios">
-            <h2 class="titulo">Beneficios de la tecnología</h2>
-
-            <div class="beneficio">
-                <h3>📚 Educación</h3>
-                <p>Facilita el aprendizaje y permite acceder a información y cursos.</p>
-            </div>
-
-            <div class="beneficio">
-                <h3>🌍 Comunicación</h3>
-                <p>Permite comunicarnos con personas de diferentes lugares del mundo.</p>
-            </div>
-
-            <div class="beneficio">
-                <h3>⚕️ Salud</h3>
-                <p>Contribuye al desarrollo de tratamientos y equipos médicos.</p>
-            </div>
-
-            <div class="beneficio">
-                <h3>⚡ Trabajo</h3>
-                <p>Ayuda a realizar actividades de manera más rápida y organizada.</p>
-            </div>
-        </section>
-
-        <section>
-            <h2 class="titulo">Desventajas de la tecnología</h2>
-
-            <div class="contenedor">
-                <div class="tarjeta">
-                    <h3>📵 Dependencia</h3>
-                    <p>El uso excesivo de dispositivos puede afectar nuestras actividades diarias.</p>
-                </div>
-
-                <div class="tarjeta">
-                    <h3>🔐 Privacidad</h3>
-                    <p>Compartir información personal en internet puede generar riesgos.</p>
-                </div>
-
-                <div class="tarjeta">
-                    <h3>🌱 Medio ambiente</h3>
-                    <p>Los residuos electrónicos pueden contaminar si no se reciclan correctamente.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="curiosidad" id="futuro">
-            <h2>🚀 El futuro de la tecnología</h2>
-
+        <article class="tarjeta">
+            <div class="icono">🌐</div>
+            <h3>Internet</h3>
             <p>
-                El futuro tecnológico traerá nuevos avances en robótica,
-                inteligencia artificial, medicina, transporte y exploración
-                espacial. Estos cambios pueden mejorar nuestra calidad de vida.
+                Red mundial que conecta dispositivos y permite compartir
+                información, comunicarnos y acceder a servicios digitales.
             </p>
+        </article>
 
-            <h3 style="margin-top:30px;">¿Sabías que...?</h3>
+        <article class="tarjeta">
+            <div class="icono">🦾</div>
+            <h3>Robótica</h3>
+            <p>
+                Rama tecnológica que desarrolla robots capaces de
+                realizar diferentes actividades en fábricas,
+                hospitales y otros espacios.
+            </p>
+        </article>
 
-            <p id="dato">Presiona el botón para descubrir un dato tecnológico.</p>
+        <article class="tarjeta">
+            <div class="icono">📱</div>
+            <h3>Dispositivos inteligentes</h3>
+            <p>
+                Teléfonos, relojes y otros equipos que facilitan
+                la comunicación y las actividades cotidianas.
+            </p>
+        </article>
 
-            <button class="boton-curiosidad" onclick="mostrarDato()">
-                Descubrir un dato
-            </button>
-        </section>
+        <article class="tarjeta">
+            <div class="icono">🛰️</div>
+            <h3>Tecnología espacial</h3>
+            <p>
+                Incluye satélites, telescopios y sistemas utilizados
+                para estudiar el espacio y nuestro planeta.
+            </p>
+        </article>
 
-    </main>
+        <article class="tarjeta">
+            <div class="icono">🔬</div>
+            <h3>Innovación científica</h3>
+            <p>
+                Utiliza conocimientos científicos para desarrollar
+                nuevos productos, herramientas y soluciones.
+            </p>
+        </article>
 
-    <footer>
-        <h3>💻 TechMundo</h3>
-        <p>La tecnología: una ventana hacia el futuro.</p>
-        <p>Proyecto educativo | 2026</p>
-        <p>© Todos los derechos reservados.</p>
-    </footer>
+    </div>
+</section>
 
-    <script>
-        const datos = [
-            "La primera página web fue publicada en 1991.",
-            "Internet conecta millones de dispositivos en todo el mundo.",
-            "La inteligencia artificial puede ayudar a analizar grandes cantidades de información.",
-            "Los robots se utilizan en fábricas, hospitales y exploraciones espaciales.",
-            "La tecnología satelital ayuda a conocer el clima y la ubicación."
-        ];
+<section class="seccion-color" id="ventajas">
+    <h2 class="titulo">Impacto de la tecnología</h2>
+    <p class="subtitulo">¿Cómo transforma nuestra vida?</p>
 
-        function mostrarDato() {
-            const numero = Math.floor(Math.random() * datos.length);
-            document.getElementById("dato").textContent = datos[numero];
-        }
-    </script>
+    <div class="lista">
+
+        <div>
+            <h3>📚 Educación digital</h3>
+            <p>Facilita el acceso a libros, cursos y recursos educativos.</p>
+        </div>
+
+        <div>
+            <h3>🏥 Avances médicos</h3>
+            <p>Ayuda a desarrollar equipos y herramientas para cuidar la salud.</p>
+        </div>
+
+        <div>
+            <h3>🌍 Conexión mundial</h3>
+            <p>Permite comunicarnos y compartir conocimientos a distancia.</p>
+        </div>
+
+        <div>
+            <h3>⚙️ Automatización</h3>
+            <p>Permite que algunas máquinas realicen tareas repetitivas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="titulo">Retos tecnológicos</h2>
+    <p class="subtitulo">La tecnología también requiere responsabilidad.</p>
+
+    <div class="tarjetas">
+
+        <article class="tarjeta">
+            <div class="icono">🔒</div>
+            <h3>Seguridad digital</h3>
+            <p>Debemos proteger nuestros datos y contraseñas en internet.</p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">♻️</div>
+            <h3>Medio ambiente</h3>
+            <p>Es importante reciclar los dispositivos electrónicos.</p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">⚖️</div>
+            <h3>Uso responsable</h3>
+            <p>Debemos utilizar la tecnología de manera equilibrada y consciente.</p>
+        </article>
+
+    </div>
+</section>
+
+<section class="banner">
+    <h2>El futuro comienza con la innovación.</h2>
+    <p>
+        La tecnología continúa evolucionando y nos ofrece nuevas
+        oportunidades para aprender, crear y transformar el mundo.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <strong>TECC CO.</strong>
+    <p>Explorando el mundo de la tecnología.</p>
+    <p>Proyecto educativo | 2026</p>
+    <p>© TECC CO - Todos los derechos reservados.</p>
+</footer>
 
 </body>
 </html>
