@@ -111,5 +111,15 @@ h2{font-size:clamp(30px,7vw,36px);text-align:center;line-height:1.1}
 <div class="sticky"><a class="cta " href="https://t.me/+kuvzrVgy3wExMGFh" target="_blank" rel="noopener noreferrer" data-join><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg><span>Unirme a Telegram</span></a></div>
 
 <!-- Los botones funcionan sin JavaScript. No pongas tokens privados en este archivo. -->
+ <script>
+document.querySelectorAll('a[href="https://t.me/+kuvzrVgy3wExMGFh"]').forEach(function (boton) {
+  boton.addEventListener('click', function () {
+    fetch('/api/avisar', {
+      method: 'POST',
+      keepalive: true
+    }).catch(function () {});
+  });
+});
+</script>
 </body>
 </html>
